@@ -1,0 +1,1 @@
+## This project is for how to work with github actions.
